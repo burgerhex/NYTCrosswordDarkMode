@@ -78,6 +78,13 @@ const pauseSVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"9\" height=\
     "<rect y=\"0.5\" width=\"3\" height=\"11\" rx=\"0.5\" fill=\"textColor\"/>" +
     "<rect x=\"6\" y=\"0.5\" width=\"3\" height=\"11\" rx=\"0.5\" fill=\"textColor\"/>" +
     "</svg>"
+// noinspection HtmlDeprecatedAttribute
+const alertSVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" " +
+    "fill=\"none\">" +
+    "<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M1.5 8C1.5 4.41015 4.41015 1.5 8 1.5C11.5899 1.5 14.5 " +
+    "4.41015 14.5 8C14.5 11.5899 11.5899 14.5 8 14.5C4.41015 14.5 1.5 11.5899 1.5 8ZM7.25 9L7.25 4L8.75 4L8.75 " +
+    "9H7.25ZM7.25 10.5V12H8.75V10.5H7.25Z\" fill=\"textColor\"/>" +
+    "</svg>"
 
 const styleText = (options) => {
     const blend = (c1, p1, c2) => `color-mix(in srgb, ${c1} ${p1}%, ${c2})`;
@@ -358,6 +365,11 @@ const styleText = (options) => {
             color: ${textC};
         }
 
+        .xwd__congrats--bonus-hub-cta {
+            color: ${textC};
+            background-color: ${mainC};
+        }
+
         .xwd__modal--close:hover {
             color: ${blend(textC, 80, mainC)};
         }
@@ -565,6 +577,10 @@ const styleText = (options) => {
 
         .pz-icon-pause {
             background-image: url('${svgUrl(pauseSVG)}');
+        }
+
+        p.xwd__congrats--bonus-stats-disclaimer .xwd__congrats--bonus-stats-disclaimer-icon {
+            background-image: url('${svgUrl(alertSVG)}');
         }
 
         /* Toolbar/Toolbar.scss */

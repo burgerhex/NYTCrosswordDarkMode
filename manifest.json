@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "NYT Crossword Dark Mode",
-    "version": "2.2",
+    "version": "2.3",
     "description": "Adds a dark mode to the New York Times Crossword page",
     "icons": {
         "16": "images/icon-16.png",
@@ -16,7 +16,8 @@
         {
             "js": ["scripts/content.js"],
             "matches": [
-                "https://www.nytimes.com/crosswords/game/*"
+                "https://www.nytimes.com/crosswords/game/*",
+                "https://www.nytimes.com/games/bonus/crossword/*"
             ]
         }
     ],

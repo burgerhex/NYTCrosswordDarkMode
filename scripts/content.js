@@ -425,7 +425,7 @@ const styleText = (options) => {
             color: ${textC};
             border: 1px solid ${textC};
 
-            &:hover {
+            &:hover:not(:disabled) {
                 background-color: ${blend(mainC, 95, textC)};
                 color: ${textC};
             }

@@ -9,7 +9,7 @@ class ColorOptions {
   name: string = "Default";
   // stuff on the page
   mainPageColor: string = "#ffffff";
-  pageAccentColor: string = "#4083fb";
+  pageAccentColor: string = "#0092e6";
   pageTextColor: string = "#000000";
   clueBarBackgroundColor: string = "#dcefff";
   // stuff in the crossword

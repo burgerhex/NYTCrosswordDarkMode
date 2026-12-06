@@ -256,11 +256,14 @@ const styleText = (options) => {
         }
 
         .xwd__clue--selected {
-            background-color: ${highlightedC};
+            background-color: ${blend(mainC, 86, accentC)};
+            border-left-color: ${accentC};
+            color: ${textC}
         }
 
         .xwd__clue--highlighted {
-            border-left-color: ${highlightedC};
+            border-left-color: ${accentC};
+            color: ${textC}
         }
 
         /* ClueList/ClueList.scss */
